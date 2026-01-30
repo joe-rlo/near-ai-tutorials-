@@ -4,6 +4,10 @@
 
 Build real NEAR dApps using AI agent skills. Each tutorial provides the exact prompts and complete working code to go from zero to deployed in minutes.
 
+## Values
+
+We believe in simple over complex, minimal APIs, and shipping things that work. Read **[VALUES.md](VALUES.md)** — it governs every tutorial, prompt, and line of code in this repo.
+
 ## What This Is
 
 This repository demonstrates the power of AI-assisted NEAR development. Instead of reading documentation for hours, you load the right skills into your AI assistant and prompt your way to production-ready code.
@@ -12,6 +16,7 @@ Each tutorial shows you:
 - ✨ **3-5 prompts** that build a complete NEAR application
 - 🎯 **Which skills to load** for each project
 - 💻 **Working, deployable code** (contracts + frontends)
+- 📖 **A plan** reviewed against our values before implementation
 - 📚 **Explanations** of what was generated and why it works
 
 ## Who This Is For
@@ -38,15 +43,20 @@ Traditional approach:
 
 ### 1. Install NEAR Agent Skills
 
-**Option A: From ClawdHub (Recommended)**
+Install from [**near/agent-skills**](https://github.com/near/agent-skills):
+
 ```bash
-# Coming soon - one-command install
-clawd install near-smart-contracts near-kit near-connect-hooks near-intents near-ai
+npx skills add near/agent-skills
 ```
 
-**Option B: Manual Install**
+Or install individual skills:
+```bash
+npx skills add near/agent-skills --skill near-smart-contracts
+npx skills add near/agent-skills --skill near-kit
+npx skills add near/agent-skills --skill near-intents
+```
 
-See [SKILLS-SETUP.md](SKILLS-SETUP.md) for detailed installation instructions.
+See [SKILLS-SETUP.md](SKILLS-SETUP.md) for more options (pnpm, yarn, bun).
 
 ### 2. Pick a Tutorial
 
@@ -98,6 +108,7 @@ Each tutorial contains:
 ```
 01-tutorial-name/
 ├── README.md           # What we're building, prerequisites
+├── PLAN.md            # Architecture + values review (reviewed BEFORE code)
 ├── PROMPT.md          # The exact prompts (copy-paste ready)
 ├── WALKTHROUGH.md     # Explanation of the generated code
 └── code/              # Complete working implementation
@@ -105,6 +116,8 @@ Each tutorial contains:
     ├── frontend/      # React/Next.js UI
     └── tests/         # Test suites
 ```
+
+**Every tutorial starts with a plan.** See [PLAN_REVIEW.md](PLAN_REVIEW.md) for the process.
 
 ## Available NEAR Skills
 
